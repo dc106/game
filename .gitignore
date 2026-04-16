@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Node / Web games
+node_modules/
+dist/
+build/
+
+# Python games
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Godot
+.import/
+export.cfg
+export_presets.cfg
+*.translation
